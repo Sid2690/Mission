@@ -9,19 +9,19 @@ Reference for every task. Follow in order.
 - Collect how the applicant's record maps to the requirements — including honest gaps.
 
 ## 2. FACT-CHECK THE APPLICANT
-- Read `/home/user/main_cv/main.txt` before naming any paper, role, date, skill or number of the applicant.
+- Read all the documents in this repo before naming any paper, role, date, skill or number of the applicant.
 - His locked claims stand as written; never invent or upgrade anything.
 
 ## 3. WRITE IN HIS VOICE
+- Check the cover letters/application letters in this which give you idea about the tone and style.
 - Simple Indian English, Class-12 tone, humane. No corporate/AI buzzwords, no polished consultancy prose.
 - Never open "I am writing to apply"; start "I am Sidharth…".
-- BANNED PHRASES (never use): "What stayed with me" (and similar formulaic openers).
+- BANNED PHRASES (never use): "What stayed with me" (and similar formulaic openers). and avoid combining two sentences and connecting with ;
 - No em dashes anywhere (en dashes in date ranges OK).
 - Only sentence allowed for flexibility: "The starting date is flexible from my side."
 - No teaching percentages; no grades on application CVs; degree line "Major in Physics, Minor in Data Science" (no bracket).
-- Letters: no private GitHub, no CUDA/Multi-GPU DDP, no "fractal", no FastCycle/540-step, "Chebyshev KAN" = "350+ citations", KAN only as "a more interpretable multilayer-perceptron-like architecture".
+- Letters: no private GitHub, no CUDA/Multi-GPU DDP, no "fractal", no FastCycle/540-step, "Chebyshev KAN" = "350+ citations", KAN only as "a more interpretable multilayer-perceptron-like architecture". and use a bit abstract wording (u might see in the application letter for kth intro part, like that)
 - Dictated text: clean rough dictation (incl. profanity) into plain language; keep his substance and sequence. Text he pasted himself: grammar-only, never rewrite/restructure.
-- Honest gaps are stated openly ("I have not worked on X before") followed by his learning method (read papers, small code, check claims, build up).
 - Engage the professor's real, verified recent work — respectfully; never write as if questioning/criticising their work.
 - Close with the attachments actually required by that ad (never say a letter attaches itself), his talk-to-you line where fitting.
 - DO NOT reuse the same letter skeleton everywhere: every letter gets its own structure, opening, paragraph order and angle built around THAT posting. No recycled blocks (degree story, project lists, learning-method line, close) appearing verbatim across applications.
