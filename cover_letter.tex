@@ -1,0 +1,73 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+
+\geometry{left=0.7in, right=0.7in, top=0.5in, bottom=0.55in}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\tolerance=2000
+\emergencystretch=4em
+
+\definecolor{primary}{RGB}{25, 60, 115}
+\definecolor{secondary}{RGB}{180, 50, 60}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=primary,
+  linkcolor=primary
+}
+
+\begin{document}
+
+% ===== HEADER =====
+\begin{center}
+  {\fontsize{20}{22}\selectfont\textbf{\textcolor{primary}{SIDHARTH SS}}}\\[3pt]
+  {\small\textcolor{secondary}{Integrated BS-MS in Physics, IISER Mohali}}\\[4pt]
+  {\small
+    \faPhone\ (+91) 9745699594 \hspace{0.4cm}
+    \faEnvelope\ \href{mailto:sidharth.iiserm@gmail.com}{sidharth.iiserm@gmail.com} \hspace{0.4cm}
+    \faGithub\ \href{https://github.com/sidhu2690}{sidhu2690} \hspace{0.4cm}
+    \faGraduationCap\ \href{https://scholar.google.com/citations?user=u0DwO-4AAAAJ&hl=en}{Google Scholar}
+  }
+\end{center}
+\vspace{-6pt}
+\noindent\textcolor{primary}{\rule{\textwidth}{0.8pt}}
+\vspace{4pt}
+
+{\small
+\textbf{To:} CS@Max Planck Doctoral Program, Admissions \hfill \textbf{Date:} December 9, 2026\\[3pt]
+\textbf{\textcolor{primary}{Subject: Statement of Purpose for the CS@Max Planck Doctoral Program}}
+}
+
+\vspace{4pt}
+\fontsize{10.5}{13.5}\selectfont
+
+I am Sidharth. I am broadly interested in three things: Science of AI, AI architectures and AI for Science. In Science of AI, I want to understand the principles underlying learning and generalisation in neural networks, like grokking, representation learning, neural scaling laws, etc. In AI architectures, I want to build models which are more interpretable and efficient than traditional models. In AI for Science, I want to use methods and tools which push the boundaries of science and our understanding of the universe, and bring physics-based ideas into deep learning rather than only changing the loss and calling it a PINN. I am applying to the CS@Max Planck doctoral program to continue this line of research during my PhD.
+
+I completed a five-year Integrated BS-MS in Physics from IISER Mohali in June 2026. Mathematics was always the part of school I liked most, and when it came time to choose a degree I wanted to study applied mathematics. My institute did not offer a degree in applied mathematics, and the mathematics department was too abstract for what I had in mind; I did not want proofs for their own sake, I wanted mathematics with a handle on it. So I took physics instead, and kept looking for the place where mathematics meets problems that can actually be built. That place turned out to be deep learning: it is mathematics that you can build things with and see working. I learned programming from childhood, so it was easy for me to adapt here.
+
+I came into research through the application side. During my first-year winter vacation, I got an opportunity to work with a faculty member from my institute who works on proteins, and I worked with him for a month on a machine-learning-based torsion angle prediction problem. I started from there, and I found the idea interesting: learning patterns from data. Thereafter, I worked on many problems with people across the globe on the application side, mainly in physics, from optimisation problems to complex computer vision problems. I learned that I enjoy the modelling itself more than any single application.
+
+More than using these tools on applications, I always wanted to build things. We had a small group of friends where we discussed the new papers in deep learning from 2023 onwards; we used to implement those papers and upload them on GitHub, and some of them got good attention from the GitHub community, which was so inspiring, and I always wanted to put my hands here. In 2024, with my friends, we designed a new multilayer perceptron alternative which is more interpretable than the traditional MLP, and we uploaded the paper on arXiv, and that paper got 350+ citations so far, which was an amazing experience in my research life, since it was original research work from our side without mentorship from a senior professor. We have tried many things; most of them didn't work and some of them did. Recently, I myself was doing a small experiment, and from the observations and the math behind it I built a new transformer architecture which cuts the query-key parameters of the standard attention block by 50\% without losing the expressiveness, and it is more memory efficient and computationally efficient. This is my biggest discovery, which can cut around 10\% of the total parameters of today's large language models (varies depending on the model), and this, I think, can save a lot of money in practice. I have trained this on the GPT-2 architecture on the miniPile dataset, and the performance is nearly identical or sometimes better than the traditional transformers. The work is written up as \emph{Your Query Is My Key} (arXiv:2611.38680). I also designed a pruning method that removes what a network does not need for a given task without extra training or inference cost, and a symbolic regression framework built on the same idea; both start from the same question: what does the network actually need. Three of my papers have been published so far. This work shaped how I do research: I think first, form an intuition, run experiments, check the theory and the mathematics, and then build things up.
+
+Since July 2026 I have been a Research Fellow at Plaksha University, where I work on multi-agent reinforcement learning problems: a group of agents that have to explore a space together, where some of the agents' measurements are not reliable, and we have to figure out who they are and remove their contribution while building the map, so reliability and learning meet in one problem. This work, \emph{Adaptive Multi-Agent Coordination with Learned Agent Reliability}, is under review at AAMAS 2027.
+
+At this point in my work I want to go deeper. I myself have found more interest in the mathematical side of machine learning rather than using these techniques to solve some problems which, in practice, anyone can do, especially in this era of agents. Like Sam Altman said, I do this because I love this; it is not because this is the only boat which is still floating. I was doing this independently even before ChatGPT got popular. I have strong fundamentals and a great understanding of this field, and my profile reflects that. And I want to learn more, learn deep, build more, and make everyone's life easy.
+
+I am applying to the CS@Max Planck doctoral program because of multiple reasons. One major reason is the environment and the exposure I can get from there. The second is that, like everyone else, I want to improve my understanding, do original research and contribute to the community. And the third is because of the curriculum of this program, which is different from a regular PhD: courses and research run together from the start, and I can spend time in different groups and learn from them before settling with a group. I appreciate this structure a lot.
+
+I have worked with research groups in Italy, the United States and India, on different problems, so I am used to moving between fields and different problems, and picking up what a new one needs quickly. I have also done a large part of my work on my own, so I am comfortable with long problems that do not have an answer yet, and I have mentored students along the way. I would bring a physics way of thinking to the program.
+
+I have attached my CV, my transcripts and the contact details of two referees. I would welcome the opportunity to discuss my application. I hope I will get a chance to talk to you.
+
+\vspace{4pt}
+Sincerely,\par\vspace{6pt}
+\textbf{\textcolor{primary}{Sidharth SS}}
+
+\end{document}
