@@ -1,0 +1,74 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+
+\geometry{left=0.7in, right=0.7in, top=0.5in, bottom=0.55in}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\tolerance=2000
+\emergencystretch=4em
+
+\definecolor{primary}{RGB}{25, 60, 115}
+\definecolor{secondary}{RGB}{180, 50, 60}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=primary,
+  linkcolor=primary
+}
+
+\begin{document}
+
+% ===== HEADER =====
+\begin{center}
+  {\fontsize{20}{22}\selectfont\textbf{\textcolor{primary}{SIDHARTH SS}}}\\[3pt]
+  {\small\textcolor{secondary}{Integrated BS-MS in Physics, IISER Mohali}}\\[4pt]
+  {\small
+    \faPhone\ (+91) 9745699594 \hspace{0.4cm}
+    \faEnvelope\ \href{mailto:sidharth.iiserm@gmail.com}{sidharth.iiserm@gmail.com} \hspace{0.4cm}
+    \faGithub\ \href{https://github.com/sidhu2690}{sidhu2690} \hspace{0.4cm}
+    \faGraduationCap\ \href{https://scholar.google.com/citations?user=u0DwO-4AAAAJ&hl=en}{Google Scholar}
+  }
+\end{center}
+\vspace{-6pt}
+\noindent\textcolor{primary}{\rule{\textwidth}{0.8pt}}
+\vspace{4pt}
+
+{\small
+\textbf{To:} Professor Kathl\'en Kohn, KTH Royal Institute of Technology, doctoral student position in mathematics (Ref.\ PA-2026-3969) \hfill \textbf{Date:} December 9, 2026
+}
+
+\vspace{4pt}
+\fontsize{10.5}{13.5}\selectfont
+
+I am Sidharth. I am applying for the doctoral student position in mathematics at the intersection of algebraic geometry and neural network theory. I have been building deep learning models for the past five years, and I keep running into questions that my experiments cannot answer on their own: why do these models work, which of the structures I put inside them are doing the real work, and which are only there because I put them there? I want to pursue research studies so that I can answer questions like these with mathematics, and this project, at the geometry of what neural networks learn, is exactly where I want to do it.
+
+I did an Integrated BS-MS in physics at IISER Mohali. I did not want proofs for their own sake, I wanted mathematics with a handle on it. That place turned out to be deep learning: it is mathematics that you can build things with and see working. During my degree I started reading papers from other fields and implementing them with a few friends. We used to implement those papers and upload them on GitHub, which was so inspiring. That was the beginning of my research, and it was an amazing experience in my research life: I wrote my first transformer paper with a group of friends, without mentorship from a senior professor.
+
+Since then I have built a research record around one idea: give a neural network the right structure and it needs less to do more. My paper Chebyshev KAN, written with friends, changed the activation functions of Kolmogorov-Arnold networks to Chebyshev polynomials, a polynomial family with known properties, and the paper has 350+ citations. My transformer paper reduces the query-key parameters of standard attention by 50\% and about 10\% of the total parameters of large language models; I trained the GPT-2 model of 355M parameters with it on the miniPile dataset and got nearly identical or better results, so it saves a lot of money. I also have a plug-and-train method that prunes a neural network to the structure a task actually needs. Three of my papers have been published so far, and a fourth, on learning reliable policies in multi-agent reinforcement learning, is under review at AAMAS 2027. Since July 2026 I have been a Research Fellow at Plaksha University, working independently on my own research questions.
+
+I release my code and write down what I find so that other people can check it. My first papers were written with a group of friends, without a supervisor telling us what to do, and that taught me to plan my own work, run the experiments, and see them through. A doctoral project asks for exactly this: long experiments, careful proofs, and the patience to keep one question in front of you for years. I am used to working this way, and I want the environment to do it properly.
+
+I have chosen research studies for a reason that comes from my own work: every paper I have written ends with results I can show but not fully explain. The transformer works, Chebyshev KAN works, pruning works; what I want next is to understand why, with mathematics, in a place where the theory is the subject and not the tool.
+
+Apart from the questions, I bring what I have from building things. I have set up training pipelines at scale, I know how long experiments fail and how to debug them, and I have written code that other people use. In a group I am the person who reads the papers, implements the baseline first, and then asks why it works. My papers are written with people from different backgrounds, physics and mathematics and computer science, so I am used to discussing research across fields instead of inside one.
+
+My academic interests sit where this project sits. In my attention work I asked how much of attention can be removed without losing what it computes. In Chebyshev KAN I replaced generic activations with polynomials, which is an algebraic choice made on purpose. In my pruning work I ask what a network actually needs for a task. I even worked on the layout of a gamma ray observatory, which is a geometry problem in disguise, and that paper was published too. All of these are the same question from different sides: which structure does a neural network really use? Your project description puts the question sharply: which geometric structures in the latent spaces of generative models are learned from the data, and which are imposed by the model itself? I have been attacking this question from the experiments side, training models and measuring what comes out. I want the algebraic geometry behind it, so that the answers are not only in plots but in mathematics.
+
+Your group's work on the geometry and uncertainty of learned representations, and the neuroalgebraic geometry of deep networks, is the closest match to what I want to understand. I have an attention paper of my own, so the algebraic geometry of attention mechanisms is not new ground for me, it is the ground I already work on, seen from the theory side. The example in your project description, telling from a photo taken from above which side view of a die a model has actually learned, is exactly the kind of question I want to spend years on. Enrolling in KTH's doctoral program in mathematics while working in an interdisciplinary team on this project would let me do the two things together: keep building models, and learn to prove things about them.
+
+After the PhD I want to continue research on the mathematical side of machine learning, in academia or in a research lab, and eventually teach this bridge between algebra and learning to students. I would like to keep the habit I have now: reading a paper from a completely different field and building the first experiment myself. If the PhD gives me the tools to also prove why these things work, I would be doing what I set out to do when I moved from physics to deep learning. I work mainly in Python with PyTorch, I am used to running large experiment grids, and I am comfortable with the slow, careful work that proofs and long experiments both need. I have worked in physics, climate and particle physics before, so moving into a new corner of mathematics is not new for me. I read papers outside my field and learn what I need from them, which is how I got here in the first place.
+
+The starting date is flexible from my side. I have attached my CV, my list of publications, and the contact details of two references. I hope I will get a chance to talk to you.
+
+\vspace{4pt}
+Sincerely,\par\vspace{6pt}
+\textbf{\textcolor{primary}{Sidharth SS}}
+
+\end{document}
